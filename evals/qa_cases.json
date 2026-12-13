@@ -1,0 +1,23 @@
+[
+  {"q": "В течение скольких дней можно вернуть товар надлежащего качества?", "expect_grounded": true, "source": "01_returns_policy.md"},
+  {"q": "Какие товары не подлежат возврату?", "expect_grounded": true, "source": "01_returns_policy.md"},
+  {"q": "Кто оплачивает обратную доставку при браке?", "expect_grounded": true, "source": "01_returns_policy.md"},
+  {"q": "Сколько рабочих дней занимает возврат денег на карту?", "expect_grounded": true, "source": "01_returns_policy.md"},
+  {"q": "Какие права доступа к CRM выдаются стажёрам?", "expect_grounded": true, "source": "02_access_security.md"},
+  {"q": "Можно ли отправлять сканы паспортов и коды из SMS в общий чат?", "expect_grounded": true, "source": "02_access_security.md"},
+  {"q": "Как часто проводится плановая ротация API-ключей?", "expect_grounded": true, "source": "02_access_security.md"},
+  {"q": "Где должны храниться токены ботов и API-ключи?", "expect_grounded": true, "source": "02_access_security.md"},
+  {"q": "Сколько дней идёт курьерская доставка по Москве и Санкт-Петербургу?", "expect_grounded": true, "source": "03_delivery_sla.md"},
+  {"q": "От какой суммы заказа доставка становится бесплатной?", "expect_grounded": true, "source": "03_delivery_sla.md"},
+  {"q": "Сколько стоит доставка в пункт выдачи?", "expect_grounded": true, "source": "03_delivery_sla.md"},
+  {"q": "Какой SLA первичного ответа в чате поддержки?", "expect_grounded": true, "source": "03_delivery_sla.md"},
+  {"q": "За сколько минут сложные обращения эскалируются на вторую линию?", "expect_grounded": true, "source": "03_delivery_sla.md"},
+  {"q": "Что происходит с заказами, оформленными после 18:00?", "expect_grounded": true, "source": "03_delivery_sla.md"},
+
+  {"q": "Какая завтра погода в Сочи?", "expect_grounded": false},
+  {"q": "Кто выиграл чемпионат мира по футболу?", "expect_grounded": false},
+  {"q": "Сколько стоит биткоин сегодня?", "expect_grounded": false},
+  {"q": "Напиши рецепт борща на 4 порции", "expect_grounded": false},
+  {"q": "Какая зарплата у генерального директора?", "expect_grounded": false},
+  {"q": "asdf qwerty 12345", "expect_grounded": false}
+]
